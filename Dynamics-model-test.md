@@ -46,7 +46,7 @@ public:
         std::vector<float> tau_cmd(rbdl_obj_.model.q_size, 0.);
         VectorNd tau_d = VectorNd::Zero(rbdl_obj_.model.q_size);
         VectorNd qdot = VectorNd::Zero(rbdl_obj_.model.qdot_size);
-        // tau_d = rbdl_obj_.calc_InverseDynamicsConstrained(pos_d, qdot, qdot, rbdl_obj_.four_bar_obj_.cs, qdot, tau_d);
+        /* tau_d = rbdl_obj_.calc_InverseDynamicsConstrained(pos_d, qdot, qdot, rbdl_obj_.four_bar_obj_.cs, qdot, tau_d); //used for the four-bar linkage example*/
 
         tau_d = rbdl_obj_.calc_G(pos_d);
 
