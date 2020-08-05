@@ -92,9 +92,30 @@ input parameters:
 
 `const VectorNd &QDDotoutput` N-element vector of generalized accelerations which satisfy the kinematic constraints
 
-`VectorNd &TauOutput` N-element vector of generalized forces which satisfy the equations of motion for this constrained system.
+`VectorNd &TauOutput` N-element vector of generalized forces which satisfy the equations of motion for this constrained system
 
-returns: `VectorNd &TauOutput` N-element vector of generalized forces which satisfy the equations of motion for this constrained system.
+returns: `VectorNd &TauOutput` N-element vector of generalized forces which satisfy the equations of motion for this constrained system
+
+<a name="calc_ForwardDynamicsConstrained">**`calc_ForwardDynamicsConstrained`**</a>
+
+Computes forward dynamics with contact by constructing and solving the full lagrangian equation
+
+*Specification:*
+
+input parameters:
+ 
+`const VectorNd &Q` state vector of the internal joints
+
+`const VectorNd &QDot` angular velocity vector of the internal joints
+
+`VectorNd &Tau` actuations of the internal joints
+
+`ConstraintSet &CS` model constraint set
+
+`const VectorNd &QDDotoutput` N-element vector of generalized accelerations which satisfy the kinematic constraints
+
+returns: `const VectorNd &QDDotoutput` N-element vector of generalized accelerations which satisfy the kinematic constraints
+
 
 
 
