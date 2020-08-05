@@ -45,7 +45,6 @@ Computes inverse dynamics with the Newton-Euler Algorithm (open-loop systems).
 *Specification:*
 
 input parameters:
-
  
 `const VectorNd &Q` state vector of the internal joints
 
@@ -56,6 +55,48 @@ input parameters:
 `VectorNd &Tau` actuations of the internal joints
 
 returns: `VectorNd &Tau` computed torque for internal joints
+
+<a name="calc_ForwardDynamics">**`calc_ForwardDynamics`**</a>
+
+Computes forward dynamics with the Articulated Body Algorithm (open-loop systems).
+
+*Specification:*
+
+input parameters:
+ 
+`const VectorNd &Q` state vector of the internal joints
+
+`const VectorNd &QDot` angular velocity vector of the internal joints
+
+`VectorNd &Tau` actuations of the internal joints
+
+`const VectorNd &QDDot` angular acceleration vector of the internal joints
+
+returns: `VectorNd &QDDot` angular acceleration vector of the internal joints
+
+<a name="calc_InverseDynamicsConstrained">**`calc_InverseDynamicsConstrained`**</a>
+
+An inverse-dynamics operator that can be applied to fully-actuated constrained systems.
+
+*Specification:*
+
+input parameters:
+ 
+`const VectorNd &Q` state vector of the internal joints
+
+`const VectorNd &QDot` angular velocity vector of the internal joints
+
+`const VectorNd &QDDotDesired` N-element vector of desired generalized accelerations
+
+`ConstraintSet &CS` model constraint set
+
+`const VectorNd &QDDotoutput` N-element vector of generalized accelerations which satisfy the kinematic constraints
+
+`VectorNd &TauOutput` N-element vector of generalized forces which satisfy the equations of motion for this constrained system.
+
+returns: `VectorNd &TauOutput` N-element vector of generalized forces which satisfy the equations of motion for this constrained system.
+
+
 
 
 
