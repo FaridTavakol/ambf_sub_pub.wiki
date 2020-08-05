@@ -103,4 +103,5 @@ struct KUKA_LBR
 };
 
 ```
+The robot description file format in the AMBF simulator is written in a YAML file format, where all the information regarding the joints and bodies are stored. By accessing the description file, information regarding the mass, Center Of Mass (COM), inertia, the translational offset between the parent and child bodies, etc,. for each joint and body are obtained.
 
