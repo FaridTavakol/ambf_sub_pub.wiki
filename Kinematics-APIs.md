@@ -1,6 +1,6 @@
 Methods related to the kinematic calculations are provided in this section. Note that some methods are for use in the serial systems (unconstrained), while the others are specifically for use in the parallel (closed-loop) systems.
 
-`[get_num_joints](#https://github.com/FaridTavakol/ambf_sub_pub/wiki/Kinematics-APIs)` returns the degrees of freedom of the model
+`get_num_joints` returns the degrees of freedom of the model
 
 `[link text](#abcd)`
 
