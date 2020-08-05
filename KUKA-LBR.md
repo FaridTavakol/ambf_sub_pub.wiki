@@ -1,0 +1,1 @@
+Here are the steps for creating a dynamics model from KUKA lbr robot in RBDL library.
