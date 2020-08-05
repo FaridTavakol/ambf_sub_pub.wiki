@@ -1,5 +1,4 @@
 Methods related to the Dynamics calculations are provided in this section. Note that some methods are for use in the serial systems (unconstrained), while others are specifically for use in the parallel (closed-loop) systems.
-[`get_num_joints`](#get_num_joints) returns the degrees of freedom of the model
 
 [`calc_M`](#calc_M ) computes the joint space inertia matrix
 
@@ -14,4 +13,52 @@ Methods related to the Dynamics calculations are provided in this section. Note 
 [`calc_ForwardDynamicsConstrained`](#calc_ForwardDynamicsConstrained) computes forward dynamics with contact by constructing and solving the full lagrangian equation
 
 [`calc_MInvTimesTau`](#calc_MInvTimesTau) computes the effect of multiplying the inverse of the joint space inertia with the joint space torque vector
+
+<a name="calc_M">**`calc_M`**</a>
+
+Computes the joint space inertia matrix by using the Composite Rigid Body Algorithm.
+
+*Specification:*
+
+input parameters:
+
+`const VectorNd &Q` state vector of the internal joints
+
+returns: `MatrixNd M` output inertia matrix
+
+<a name="calc_G">**`calc_G`**</a>
+
+Computes the N x 1 gravity matrix of the dynamics model by equating the velocity and acceleration to zero. This method is specifically for open_loop manipulators. For closed-loop systems use InverseDynamicsConstrained method.
+
+*Specification:*
+
+input parameters:
+
+`const VectorNd &Q` state vector of the internal joints
+
+returns: `VectorNd G` computed gravity vector for each joint
+
+<a name="calc_InverseDynamics">**`calc_InverseDynamics`**</a>
+
+Computes inverse dynamics with the Newton-Euler Algorithm (open-loop systems). 
+
+*Specification:*
+
+input parameters:
+
+ 
+`const VectorNd &Q` state vector of the internal joints
+
+`const VectorNd &QDot` angular velocity vector of the internal joints
+
+`const VectorNd &QDDot` angular acceleration vector of the internal joints
+
+`VectorNd &Tau` actuations of the internal joints
+
+returns: `VectorNd &Tau` computed torque for internal joints
+
+
+
+
+
 
