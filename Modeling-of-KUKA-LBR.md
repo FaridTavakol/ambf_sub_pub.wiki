@@ -1,4 +1,7 @@
 ```cpp
+#include <rbdl/rbdl.h>
+using namespace RigidBodyDynamics;
+using namespace RigidBodyDynamics::Math;
 struct KUKA_LBR
 {
     KUKA_LBR() : model(), mass(1), Q(), QDot(), QDDot(), Tau(), body_base_id(), body_l1_id(), body_l2_id(), body_l3_id(), body_l4_id(), body_l5_id(), body_l6_id(), body_l7_id()
