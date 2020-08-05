@@ -1,2 +1,2 @@
 **Creating a robot model in RBDL**
-* [Home](https://github.com/FaridTavakol/ambf_sub_pub/wiki)
+* [Model Description](https://github.com/FaridTavakol/ambf_sub_pub/wiki/Lightweight-Dynamics-Class)
