@@ -98,7 +98,7 @@ returns: `VectorNd &TauOutput` N-element vector of generalized forces which sati
 
 <a name="calc_ForwardDynamicsConstrained">**`calc_ForwardDynamicsConstrained`**</a>
 
-Computes forward dynamics with contact by constructing and solving the full lagrangian equation
+Computes forward dynamics with contact by constructing and solving the full lagrangian equation.
 
 *Specification:*
 
@@ -115,6 +115,22 @@ input parameters:
 `const VectorNd &QDDotoutput` N-element vector of generalized accelerations which satisfy the kinematic constraints
 
 returns: `const VectorNd &QDDotoutput` N-element vector of generalized accelerations which satisfy the kinematic constraints
+
+<a name="calc_MInvTimesTau">**`calc_MInvTimesTau`**</a>
+
+Computes the effect of multiplying the inverse of the joint space inertia matrix with a vector in linear time.
+
+*Specification:*
+
+input parameters:
+ 
+`const VectorNd &Q` state vector of the internal joints
+
+`const VectorNd &Tau` actuations of the internal joints
+
+`VectorNd &QDDot` vector where the result will be stored
+
+returns: VectorNd &QDDot` vector where the result will be stored
 
 
 
