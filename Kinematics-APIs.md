@@ -12,6 +12,8 @@ Methods related to the kinematic calculations are provided in this section. Note
  
 [`calc_ForwardKinematics`](#calc_ForwardKinematics) computes the cartesian position of a point on a body relative to the base (world)
 
+***
+
 <a name="get_num_joints"> **`get_num_joints`**
 
 Returns model's number of joints.
