@@ -1,3 +1,5 @@
+```cpp
+#include <rbdl/rbdl.h>
 using namespace RigidBodyDynamics;
 using namespace RigidBodyDynamics::Math;
 struct Four_bar_linkage
@@ -103,3 +105,4 @@ struct Four_bar_linkage
     double mass, virtual_mass;
     unsigned int body_a_id, body_b_id, body_c_id, body_d_id, body_virtual_id;
 };
+```
