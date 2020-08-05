@@ -14,6 +14,9 @@ Methods related to the Dynamics calculations are provided in this section. Note 
 
 [`calc_MInvTimesTau`](#calc_MInvTimesTau) computes the effect of multiplying the inverse of the joint space inertia with the joint space torque vector
 
+***
+
+
 <a name="calc_M">**`calc_M`**</a>
 
 Computes the joint space inertia matrix by using the Composite Rigid Body Algorithm.
