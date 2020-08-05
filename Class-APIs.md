@@ -1,1 +1,1 @@
-In this class, we have included some commonly used methods both for the Kinematics and Dynamcis clacluation.
+fffff
