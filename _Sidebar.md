@@ -3,8 +3,9 @@
 * [Four-bar linkage model](https://github.com/FaridTavakol/ambf_sub_pub/wiki/Modeling-of-Four-bar-Linkage)
 
 **Class APIs**
-*[Dynamics](https://github.com/FaridTavakol/ambf_sub_pub/wiki/Class-APIs)
-*[Kinematics](https://github.com/FaridTavakol/ambf_sub_pub/wiki/Class-APIs)
+* [Kinematics methods](https://github.com/FaridTavakol/ambf_sub_pub/wiki/Class-APIs)
+* [Dynamics methods](https://github.com/FaridTavakol/ambf_sub_pub/wiki/Class-APIs)
+
 
 **Controller**
-* [Model Description](https://github.com/FaridTavakol/ambf_sub_pub/wiki/Lightweight-Dynamics-Class)
+* [Controller Design](https://github.com/FaridTavakol/ambf_sub_pub/wiki/Lightweight-Dynamics-Class)
