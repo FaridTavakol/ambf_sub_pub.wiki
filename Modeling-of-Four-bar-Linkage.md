@@ -17,8 +17,8 @@ struct Four_bar_linkage
         // body a
         joint_a = Joint(JointTypeFixed);
         body_a = Body(mass, com, inertia); /* mass, com, inertia*/
-                                           /* **note** the rotation matrix is a 3*3 concise representation of a 6*6 spacial matrix.
-          The rotation matrix should be inserted as a transpose of the rotation matrix.*/
+        /* **note** the rotation matrix is a 3*3 concise representation of a 6*6 spacial matrix.
+        The rotation matrix should be inserted as a transpose of the rotation matrix.*/
         Matrix3_t body_a_rot;
         body_a_rot << 0., 0., 1.,
             0., -1., 0.,
