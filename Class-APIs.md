@@ -1,1 +1,1 @@
-fffff
+This class is a derivation of the methods from the RBDL library which provided useful methods for kinematics and dynamics calculations.
