@@ -8,5 +8,5 @@
 * [Dynamics methods](https://github.com/FaridTavakol/ambf_sub_pub/wiki/Dynamics-APIs)
 
 
-**Controller**
+**Dynamics model test**
 * [Controller Design](https://github.com/FaridTavakol/ambf_sub_pub/wiki/Lightweight-Dynamics-Class)
