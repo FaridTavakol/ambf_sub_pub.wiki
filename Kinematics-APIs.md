@@ -88,6 +88,8 @@ returns: `VectorNd &Qres` output of the computed inverse kinematics
 
 <a name="calc_ForwardKinematics">**`calc_ForwardKinematics`**</a>
 
+Method for calculating the cartesian position of a point on a body relative to the base (world).
+
 *Specification:*
 
 input parameters:
@@ -98,7 +100,7 @@ input parameters:
 
 `const Vector3d &body_point_position` the position of the point in body-local data
 
-returns: `Math::MatrixNd J` a matrix of dimensions 3 x #qdot_size where the result will be stored in
+returns: `Vector3d P` vector representing the cartesian position of the body point with respect to the base frame (world). 
 
 
 
